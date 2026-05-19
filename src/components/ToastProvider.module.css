@@ -1,0 +1,52 @@
+:root {
+  --duval-primary: #1d9e75;
+}
+
+.viewport {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  gap: 10px;
+  z-index: 9999;
+  width: min(380px, calc(100vw - 32px));
+}
+
+.toast {
+  background: #0e1110;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 12px 14px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0 12px 30px;
+  cursor: pointer;
+  transform-origin: bottom right;
+  animation: toast-in 160ms ease-out;
+  line-height: 1.3;
+}
+
+.success {
+  border-color: rgba(29, 158, 117, 0.55);
+  background: linear-gradient(180deg, rgba(29, 158, 117, 0.18), rgba(14, 17, 16, 1));
+}
+
+.error {
+  border-color: rgba(239, 68, 68, 0.55);
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.18), rgba(14, 17, 16, 1));
+}
+
+.info {
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
